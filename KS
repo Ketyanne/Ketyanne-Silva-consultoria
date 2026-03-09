@@ -1,0 +1,29 @@
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import AboutSection from "@/components/AboutSection";
+import ServicesSection from "@/components/ServicesSection";
+import AppHighlightSection from "@/components/AppHighlightSection";
+import AudienceSection from "@/components/AudienceSection";
+import CTASection from "@/components/CTASection";
+import Footer from "@/components/Footer";
+
+const Index = () => (
+  <div className="min-h-screen">
+    <Navbar />
+    <HeroSection />
+    <div id="servicos">
+      <AboutSection />
+      <ServicesSection />
+    </div>
+    <div id="app">
+      <AppHighlightSection />
+    </div>
+    <AudienceSection />
+    <div id="contato">
+      <CTASection />
+    </div>
+    <Footer />
+  </div>
+);
+
+export default Index;
